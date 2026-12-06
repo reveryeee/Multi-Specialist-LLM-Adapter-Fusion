@@ -1,4 +1,4 @@
-# Current Updates of Projects (2026.03.01)
+# Current Updates of Projects
 We selected three task scenarios: Jigsaw - Agile Community Rules Classification (https://www.kaggle.com/competitions/jigsaw-agile-community-rules), Squad_v2 (https://huggingface.co/datasets/rajpurkar/squad_v2), SNLI (https://huggingface.co/datasets/stanfordnlp/snli). These three scenarios represent distinct task types:
 
 ## Subjective Rule Judgment / Complex Semantic Alignment. 
