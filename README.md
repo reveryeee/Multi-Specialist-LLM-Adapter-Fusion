@@ -10,7 +10,7 @@ The Squad v2 scenario severely tests the model's focus. The model must precisely
 ## Formal Logic / Semantic Entailment
 The SNLI scenario involves the purest form of logical computation. The model must determine whether the relationship between the premise (P) and the hypothesis (H) is entailment, neutrality, or contradiction. This concerns neither common sense nor safety, but solely pure semantic derivation. Therefore, the model must detect logical shifts within minute lexical variations.
 
-## Our current benchmark results (2026.03.01)
+## Our current benchmark results
 We tested with 5 models:
 1. Baseline Model (original Qwen2.5-7B);  
 2. Jigsaw Specialist Model (Qwen2.5-7B fine-tuned on Jigsaw data);  
